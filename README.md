@@ -13,13 +13,9 @@
 </div>
 
 <hr>
-  <p><img src="https://skillicons.dev/icons?i=linux,vim,bash,git,python,pycharm,vscode,github,obsidian,discord" width=330/>
+  <p><img src="https://skillicons.dev/icons?i=linux,bash,git,rust,python,pycharm,vscode,github,obsidian,discord" width=330/>
   <p><img alt="Linux" src="https://img.shields.io/badge/Linux-1793D1?style=flat&logo=linux&logoColor=white" width="70" />
   <img alt="Arch Linux" src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=arch-linux&logoColor=white" width="105" />
+  <img alt="CachyOs Linux" src="https://img.shields.io/badge/CachyOS_Linux-1793D1?style=flat&logo=cachyos-linux&logoColor=white" width="105" />
 <hr>
 <br>
-<div align=center>
-<p><img width=370 align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=a-abakus&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&langs_count=8&layout=compact&locale=en&border_color=61dafb&border_radius=10" /></p>
-
-<p><img align="left" width=410 src="https://github-readme-stats.vercel.app/api?username=a-abakus&show_icons=true&locale=en&theme=react&border_color=61dafb&border_radius=10" /></p>
-</div>
